@@ -28,14 +28,15 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-    
+        "https://hydra-ai-voice-communication-assist.vercel.app",
         "https://ai-powered-communication-assist.vercel.app",
-],
+    ],
     allow_origin_regex=settings.cors_origin_regex,
     allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
 
 register_error_handlers(app)
 
